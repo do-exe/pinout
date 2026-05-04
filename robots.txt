@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pinout.maxextreme.workers.dev/sitemap.xml
